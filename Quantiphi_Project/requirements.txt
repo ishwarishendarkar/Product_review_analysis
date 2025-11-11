@@ -1,0 +1,13 @@
+pandas
+numpy
+nltk
+scikit-learn
+beautifulsoup4
+requests
+langdetect
+deep-translator
+matplotlib
+seaborn
+gensim
+tensorflow
+requests

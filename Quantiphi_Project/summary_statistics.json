@@ -1,0 +1,22 @@
+{
+  "total_reviews": 440,
+  "review_statistics": {
+    "avg_rating": 4.65,
+    "median_rating": 5.0,
+    "std_rating": 0.63
+  },
+  "sentiment_distribution": {
+    "positive": 264,
+    "negative": 38,
+    "neutral": 138,
+    "positive_percent": 60.0,
+    "negative_percent": 8.64
+  },
+  "polarity_statistics": {
+    "mean_compound": 0.331,
+    "median_compound": 0.44,
+    "std_compound": 0.4,
+    "min_compound": -0.987,
+    "max_compound": 0.994
+  }
+}

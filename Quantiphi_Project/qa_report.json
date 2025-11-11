@@ -1,0 +1,36 @@
+{
+  "overall_satisfaction": {
+    "question": "What is overall customer satisfaction?",
+    "answer": "60.0% of reviews are positive",
+    "avg_rating": "4.65/5",
+    "total_reviews": 440,
+    "positive_reviews": 264,
+    "negative_reviews": 38
+  },
+  "common_issues": {
+    "question": "What are the most common customer complaints?",
+    "answer": "Top complaints: ",
+    "complaint_frequency": {},
+    "complaint_reviews": 38
+  },
+  "strengths": {
+    "question": "What are product strengths appreciated by customers?",
+    "answer": "Top strengths: ",
+    "strength_frequency": {},
+    "strength_reviews": 264
+  },
+  "pricing": {
+    "question": "What is customer perception of pricing?",
+    "answer": "Customers find the product reasonably priced.",
+    "price_mentions": 33,
+    "positive_mentions": 26,
+    "negative_mentions": 5
+  },
+  "reliability": {
+    "question": "Is the product reliable/durable?",
+    "answer": "Customers report reliability concerns.",
+    "reliability_mentions": 3,
+    "positive_reliability": 1,
+    "negative_reliability": 2
+  }
+}
